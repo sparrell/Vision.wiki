@@ -7,7 +7,7 @@ I didn't particularly like their writing style but they make some really valuabl
 
 Until I put in a writeup, you can listen to me babble for <5 min
 in a talk I gave to a software conference
-at (2:10 to 5:30) & (35:50 to 38:20):
+at (2:10 to 5:30) & (35:50 to 38:20) in:
 * https://youtu.be/NYkwvVKlbU8?t=2m10s
 * https://youtu.be/NYkwvVKlbU8?t=35m50s
 
