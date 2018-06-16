@@ -15,3 +15,7 @@ Maybe eventually there will be a mind map here, but for now it's an incomplete, 
 * [[CyberRiskEconomics|CyberRiskEconomics]]
 * [[IACD|IACD]]
 * [[Openc2|OpenC2]]
+* [[CloudSkeuomorph|CloudSkeuomorph]]
+* [[WhyBeamErlangElixirNerves|WhyBeamErlangElixirNerves]]
+* [[SDP|SDP]]
+* [[SPA|SPA]]
