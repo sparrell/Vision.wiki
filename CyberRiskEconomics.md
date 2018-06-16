@@ -1,6 +1,7 @@
 This page is an attempt to summarize the key concepts of the book
 _How to measure anything in cybersecurity risk_ by Hubbard & Seiersen which can be found
 [here](https://www.barnesandnoble.com/w/how-to-measure-anything-in-cybersecurity-risk-douglas-w-hubbard/1122610668).
+Note this book is used as a textbook in a semester long course, so this summary will not do it justice.
 
 I didn't particularly like their writing style but they make some really valuable points.
 
