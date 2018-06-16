@@ -5,7 +5,7 @@ Note this book is used as a textbook in a semester long course, so this summary 
 
 I didn't particularly like their writing style but they make some really valuable points.
 
-Until I put in a writeup, you can listen to be babble for <5 min
+Until I put in a writeup, you can listen to me babble for <5 min
 in a talk I gave to a software conference
 at (2:10 to 5:30) & (35:50 to 38:20):
 * https://youtu.be/NYkwvVKlbU8?t=2m10s
