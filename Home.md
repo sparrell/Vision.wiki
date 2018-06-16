@@ -19,3 +19,5 @@ Maybe eventually there will be a mind map here, but for now it's an incomplete, 
 * [[WhyBeamErlangElixirNerves|WhyBeamErlangElixirNerves]]
 * [[SDP|SDP]]
 * [[SPA|SPA]]
+* [[VendorPushBack|VendorPushBack]]
+* [[ProofOfConcepts| ProofOfConcepts]]
