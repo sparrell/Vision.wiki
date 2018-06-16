@@ -1,0 +1,13 @@
+This page is an attempt to summarize the key concepts of the book
+_How to measure anything in cybersecurity risk_ by Hubbard & Seiersen which can be found
+[here](https://www.barnesandnoble.com/w/how-to-measure-anything-in-cybersecurity-risk-douglas-w-hubbard/1122610668).
+
+I didn't particularly like their writing style but they make some really valuable points.
+
+Until I put in a writeup, you can listen to be babble for <5 min
+in a talk I gave to a software conference
+at (2:10 to 5:30) & (35:50 to 38:20):
+* https://youtu.be/NYkwvVKlbU8?t=2m10s
+* https://youtu.be/NYkwvVKlbU8?t=35m50s
+
+I won't say listening to me babble for 5 minutes will replace reading the book, but it will give you a couple of highlights and maybe get you to look into it further.
