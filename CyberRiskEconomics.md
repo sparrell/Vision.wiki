@@ -26,7 +26,7 @@ A lot of the book is about how to remove cognitive bias to turn ‘subjective’
 We spend money to reduce risk and the authors show how everything can be measured in monetary terms,
 In particular something called a loss exceedance curve.
 
-
+![]( Vision/Images/04.lossexcd.png )
 
 The purple says that there is 90% chance you will lose at least
 10 thousand dollars due to cyber in the next year.
