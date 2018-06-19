@@ -1,3 +1,8 @@
+Cybersecurity spending 2017-2021 is expected to total over 1 trillion dollars 
+(reference https://cybersecurityventures.com/cybersecurity-market-report/).
+That money is being spend to reduce the risk of losing even more.
+Yet most spend decisions are made via FUD (Fear, Uncertainly, Doubt) as opposed to rational business logic.
+
 This page is an attempt to summarize the key concepts of the book
 _How to measure anything in cybersecurity risk_ by Hubbard & Seiersen which can be found
 [here](https://www.barnesandnoble.com/w/how-to-measure-anything-in-cybersecurity-risk-douglas-w-hubbard/1122610668).
